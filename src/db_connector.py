@@ -1,14 +1,18 @@
 import psycopg2
+import os
+from dotenv import load_dotenv
 
+load_dotenv('G:/ETL_task/env')
 
 def get_connection():
     try:
         conn = psycopg2.connect(
-            host='localhost',
-            port=5432,
-            dbname='Dormitory',
-            user='postgres',
-            password='Danila28102006')
+            host=os.getenv('DB_HOST'),
+            port=os.getenv('DB_PORT', 5432),
+            dbname=os.getenv('DB_NAME'),
+            user=os.getenv('DB_USER'),
+            password=os.getenv('DB_PASSWORD')
+        )
         print("Соединение с базой данных установлено успешно.")
         return conn
     except psycopg2.OperationalError as e:
