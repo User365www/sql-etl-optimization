@@ -1,0 +1,465 @@
+2025-10-29 20:23:25.637 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:23:25.638 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:23:25.639 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:23:25.640 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:23:25.641 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:24:15.378 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:24:15.378 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:24:15.379 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:24:15.397 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:24:15.398 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:24:15.403 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:24:31.883 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:24:31.884 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:24:31.884 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:24:31.885 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:24:31.886 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:24:31.889 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:24:31.890 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:24:31.891 | ERROR    | migrations:create_tables:51 - Ошибка при создании таблиц и индексов: 'DatabaseManager' object has no attribute 'connection'
+2025-10-29 20:24:54.040 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:24:54.041 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:24:54.042 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:24:54.043 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:24:54.043 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:24:54.048 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:24:54.049 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:24:54.191 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:24:54.366 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:24:54.366 | ERROR    | migrations:create_tables:51 - Ошибка при создании таблиц и индексов: 'psycopg2.extensions.cursor' object has no attribute 'commit'
+2025-10-29 20:27:09.787 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:27:09.788 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:27:09.788 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:27:09.789 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:27:09.789 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:27:09.792 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:27:09.792 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:27:09.882 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:27:09.941 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:27:09.943 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:27:09.943 | INFO     | loader:insert_data:29 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:27:09.947 | INFO     | loader:_load_json_data:17 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:27:09.948 | ERROR    | loader:_load_json_data:24 - Ошибка при загрузке данных из data/rooms.json: Expecting value: line 1 column 1 (char 0)
+2025-10-29 20:39:26.960 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:39:26.961 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:39:26.961 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:39:26.962 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:39:26.962 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:39:26.965 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:39:26.965 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:39:27.069 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:39:27.083 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:39:27.084 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:39:27.085 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:39:27.089 | ERROR    | loader:_load_json_data:25 - Ошибка при загрузке данных из data/rooms.json: Expecting value: line 1 column 1 (char 0)
+2025-10-29 20:40:21.179 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:40:21.180 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:40:21.180 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:40:21.181 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:40:21.181 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:40:21.184 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:40:21.184 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:40:21.285 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:40:21.293 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:40:21.294 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:40:21.294 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:40:21.296 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:40:21.313 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 20:40:21.382 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:40:21.411 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 20:40:21.429 | ERROR    | loader:insert_data:57 - Ошибка при вставке данных: ОШИБКА:  столбец "room" в таблице "students" не существует
+LINE 1: INSERT INTO students (id, name, birthday, sex, room) VALUES ...
+                                                       ^
+
+2025-10-29 20:40:21.430 | INFO     | loader:insert_data:59 - Откат транзакции выполнен
+2025-10-29 20:40:21.431 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:43:27.878 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:43:27.879 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:43:27.880 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:43:27.881 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:43:27.881 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:43:27.885 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:43:27.886 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:43:28.094 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:43:28.105 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:43:28.106 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:43:28.107 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:43:28.110 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:43:28.126 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 20:43:28.212 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:43:28.247 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 20:43:28.259 | ERROR    | loader:insert_data:57 - Ошибка при вставке данных: ОШИБКА:  столбец "room" в таблице "students" не существует
+LINE 1: INSERT INTO students (birthday, id, name, room, sex) VALUES ...
+                                                  ^
+
+2025-10-29 20:43:28.260 | INFO     | loader:insert_data:59 - Откат транзакции выполнен
+2025-10-29 20:43:28.261 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:45:07.782 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:45:07.782 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:45:07.783 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:45:07.784 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:45:07.784 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:45:07.787 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:45:07.787 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:45:07.874 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:45:07.883 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:45:07.885 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:45:07.885 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:45:07.888 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:45:07.907 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 20:45:07.992 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:45:08.021 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 20:45:08.022 | ERROR    | loader:insert_data:57 - Ошибка при вставке данных: 'room_id'
+2025-10-29 20:45:08.024 | INFO     | loader:insert_data:59 - Откат транзакции выполнен
+2025-10-29 20:45:08.026 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:45:25.986 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:45:25.987 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:45:25.988 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:45:25.989 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:45:25.990 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:45:25.997 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:45:25.997 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:45:26.093 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:45:26.106 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:45:26.107 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:45:26.108 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:45:26.111 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:45:26.139 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 20:45:26.341 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:45:26.377 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 20:45:27.206 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 20:45:27.222 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 20:45:27.223 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:45:27.226 | INFO     | __main__:main:39 - Выполнение запроса №1 в формате json
+2025-10-29 20:45:27.227 | INFO     | repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-10-29 20:45:27.228 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 20:45:27.311 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:45:27.339 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:46:46.785 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:46:46.786 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:46:46.786 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:46:46.787 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:46:46.787 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:46:46.790 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:46:46.791 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:46:46.892 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:46:46.902 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:46:46.903 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:46:46.903 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:46:46.905 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:46:46.920 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 20:46:46.988 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:46:47.008 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 20:46:47.285 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 20:46:47.286 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 20:46:47.287 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:46:47.289 | INFO     | __main__:main:39 - Выполнение запроса №1 в формате json
+2025-10-29 20:46:47.290 | INFO     | repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-10-29 20:46:47.290 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 20:46:47.371 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:46:47.389 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:52:36.352 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:52:36.353 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:52:36.354 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:52:36.354 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:52:36.355 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:52:36.360 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:52:36.360 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:52:36.452 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:52:36.462 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:52:36.463 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:52:36.464 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:52:36.466 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:52:36.488 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 20:52:36.564 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:52:36.580 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 20:52:36.793 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 20:52:36.794 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 20:52:36.795 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:52:36.798 | INFO     | __main__:main:39 - Выполнение запроса №1 в формате json
+2025-10-29 20:52:36.798 | INFO     | repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-10-29 20:52:36.799 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 20:52:36.875 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:52:36.896 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:52:36.920 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-10-29 20:52:36.921 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-10-29 20:53:26.739 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:53:26.740 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:53:26.741 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:53:26.741 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:53:26.742 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:53:26.747 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:53:26.747 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:53:26.852 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:53:26.866 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:53:26.868 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:53:26.868 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:53:26.871 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:53:26.895 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 20:53:26.976 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:53:26.994 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 20:53:27.264 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 20:53:27.266 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 20:53:27.267 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:53:27.269 | INFO     | __main__:main:39 - Выполнение запроса №2 в формате xml
+2025-10-29 20:53:27.270 | INFO     | repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-10-29 20:53:27.270 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 20:53:27.355 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:53:27.415 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:53:27.418 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 2_top5_rooms_smallest_avg_age.xml
+2025-10-29 20:53:27.419 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 2_top5_rooms_smallest_avg_age.xml
+2025-10-29 20:54:19.583 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 20:54:19.584 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 20:54:19.584 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 20:54:19.585 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 20:54:19.585 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 20:54:19.588 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 20:54:19.590 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 20:54:19.682 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:54:19.693 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 20:54:19.695 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:54:19.695 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 20:54:19.698 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 20:54:19.716 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 20:54:19.803 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:54:19.823 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 20:54:20.080 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 20:54:20.081 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 20:54:20.082 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 20:54:20.085 | INFO     | __main__:main:39 - Выполнение запроса №3 в формате json
+2025-10-29 20:54:20.085 | INFO     | repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-10-29 20:54:20.086 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 20:54:20.292 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 20:54:20.320 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:00:02.734 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:00:02.734 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:00:02.735 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:00:02.735 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:00:02.736 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:00:02.739 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 21:00:02.740 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 21:00:02.834 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:00:02.842 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 21:00:02.843 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:00:02.844 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 21:00:02.846 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 21:00:02.870 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 21:00:02.934 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:00:02.948 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 21:00:03.208 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 21:00:03.209 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 21:00:03.209 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:00:03.212 | INFO     | __main__:main:39 - Выполнение запроса №3 в формате json
+2025-10-29 21:00:03.213 | INFO     | repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-10-29 21:00:03.213 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:00:03.292 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:00:03.300 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:00:39.963 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:00:39.964 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:00:39.964 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:00:39.964 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:00:39.965 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:00:39.967 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 21:00:39.968 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 21:00:40.067 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:00:40.077 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 21:00:40.079 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:00:40.079 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 21:00:40.082 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 21:00:40.106 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 21:00:40.203 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:00:40.222 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 21:00:40.475 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 21:00:40.476 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 21:00:40.477 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:00:40.479 | INFO     | __main__:main:39 - Выполнение запроса №3 в формате json
+2025-10-29 21:00:40.480 | INFO     | repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-10-29 21:00:40.481 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:00:40.678 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:00:40.700 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:00.595 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:02:00.596 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:02:00.596 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:02:00.596 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:02:00.597 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:02:00.599 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 21:02:00.599 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 21:02:00.824 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:00.836 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 21:02:00.837 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:00.838 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 21:02:00.841 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 21:02:00.859 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 21:02:00.951 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:00.970 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 21:02:01.233 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 21:02:01.234 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 21:02:01.236 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:01.238 | INFO     | __main__:main:39 - Выполнение запроса №3 в формате json
+2025-10-29 21:02:01.238 | INFO     | repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-10-29 21:02:01.239 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:02:01.329 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:01.350 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:01.353 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 3_top5_rooms_largest_age_diff.json
+2025-10-29 21:02:01.353 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 3_top5_rooms_largest_age_diff.json
+2025-10-29 21:02:21.988 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:02:21.989 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:02:21.989 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:02:21.990 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:02:21.990 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:02:21.994 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 21:02:21.994 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 21:02:22.093 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:22.104 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 21:02:22.105 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:22.106 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 21:02:22.109 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 21:02:22.135 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 21:02:22.228 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:22.246 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 21:02:22.467 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 21:02:22.467 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 21:02:22.468 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:22.471 | INFO     | __main__:main:39 - Выполнение запроса №4 в формате xml
+2025-10-29 21:02:22.472 | INFO     | repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-10-29 21:02:22.473 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:02:22.665 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:22.703 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:22.715 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 4_rooms_with_mixed_sex.xml
+2025-10-29 21:02:22.716 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 4_rooms_with_mixed_sex.xml
+2025-10-29 21:02:34.599 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:02:34.600 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:02:34.600 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:02:34.601 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:02:34.601 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:02:34.604 | INFO     | __main__:main:39 - Выполнение запроса №1 в формате json
+2025-10-29 21:02:34.605 | INFO     | repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-10-29 21:02:34.605 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:02:34.810 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:34.832 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:34.837 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-10-29 21:02:34.838 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-10-29 21:02:44.907 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:02:44.908 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:02:44.909 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:02:44.910 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:02:44.911 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:02:44.914 | INFO     | __main__:main:39 - Выполнение запроса №2 в формате xml
+2025-10-29 21:02:44.916 | INFO     | repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-10-29 21:02:44.916 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:02:45.017 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:45.044 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:45.047 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 2_top5_rooms_smallest_avg_age.xml
+2025-10-29 21:02:45.048 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 2_top5_rooms_smallest_avg_age.xml
+2025-10-29 21:02:55.605 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:02:55.606 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:02:55.607 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:02:55.607 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:02:55.608 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:02:55.612 | INFO     | __main__:main:39 - Выполнение запроса №2 в формате json
+2025-10-29 21:02:55.613 | INFO     | repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-10-29 21:02:55.613 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:02:55.717 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:02:55.742 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:02:55.744 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 2_top5_rooms_smallest_avg_age.json
+2025-10-29 21:02:55.745 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 2_top5_rooms_smallest_avg_age.json
+2025-10-29 21:03:14.118 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:03:14.119 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:03:14.119 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:03:14.120 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:03:14.120 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:03:14.124 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 21:03:14.124 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 21:03:14.225 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:14.239 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 21:03:14.240 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:14.241 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 21:03:14.245 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 21:03:14.272 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 21:03:14.374 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:14.396 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 21:03:14.654 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 21:03:14.656 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 21:03:14.656 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:14.659 | INFO     | __main__:main:39 - Выполнение запроса №4 в формате json
+2025-10-29 21:03:14.660 | INFO     | repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-10-29 21:03:14.660 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:03:14.740 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:14.758 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:14.761 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 4_rooms_with_mixed_sex.json
+2025-10-29 21:03:14.762 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 4_rooms_with_mixed_sex.json
+2025-10-29 21:03:24.683 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:03:24.684 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:03:24.685 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:03:24.685 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:03:24.685 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:03:24.689 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 21:03:24.689 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 21:03:24.783 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:24.797 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 21:03:24.798 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:24.799 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 21:03:24.801 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 21:03:24.827 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 21:03:24.902 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:24.920 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 21:03:25.133 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 21:03:25.134 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 21:03:25.135 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:25.138 | INFO     | __main__:main:39 - Выполнение запроса №3 в формате xml
+2025-10-29 21:03:25.139 | INFO     | repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-10-29 21:03:25.140 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:03:25.216 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:25.231 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:25.245 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 3_top5_rooms_largest_age_diff.xml
+2025-10-29 21:03:25.247 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 3_top5_rooms_largest_age_diff.xml
+2025-10-29 21:03:36.272 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:03:36.273 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:03:36.273 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:03:36.274 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:03:36.274 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:03:36.277 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 21:03:36.278 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 21:03:36.387 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:36.400 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 21:03:36.402 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:36.403 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 21:03:36.406 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 21:03:36.436 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 21:03:36.534 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:36.560 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 21:03:36.806 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 21:03:36.807 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 21:03:36.808 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:36.810 | INFO     | __main__:main:39 - Выполнение запроса №1 в формате xml
+2025-10-29 21:03:36.811 | INFO     | repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-10-29 21:03:36.811 | INFO     | repository:_execute_query:9 - Выполнение SQL запроса
+2025-10-29 21:03:36.879 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:36.899 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:36.911 | INFO     | __main__:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.xml
+2025-10-29 21:03:36.912 | INFO     | __main__:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.xml
+2025-10-29 21:03:46.608 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:03:46.609 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:03:46.610 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:03:46.610 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:03:46.611 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-10-29 21:03:46.614 | INFO     | __main__:main:34 - Загрузка данных в базу
+2025-10-29 21:03:46.614 | INFO     | migrations:create_tables:9 - Создание таблиц и индексов
+2025-10-29 21:03:46.700 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:46.711 | INFO     | migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-10-29 21:03:46.713 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:46.714 | INFO     | loader:insert_data:30 - Начало загрузки данных: rooms=data/rooms.json, students=data/students.json
+2025-10-29 21:03:46.716 | INFO     | loader:_load_json_data:18 - Успешно загружено 1000 записей из data/rooms.json
+2025-10-29 21:03:46.737 | INFO     | loader:_load_json_data:18 - Успешно загружено 10000 записей из data/students.json
+2025-10-29 21:03:46.818 | INFO     | database:_connect:24 - Соединение успешно установлено
+2025-10-29 21:03:46.833 | INFO     | loader:insert_data:45 - Вставлено 1000 записей в таблицу rooms
+2025-10-29 21:03:47.093 | INFO     | loader:insert_data:51 - Вставлено 10000 записей в таблицу students
+2025-10-29 21:03:47.094 | INFO     | loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-10-29 21:03:47.095 | INFO     | database:_disconnect:33 - Соединение с бд закрыто
+2025-10-29 21:03:47.097 | INFO     | __main__:main:39 - Выполнение запроса №5 в формате json
+2025-10-29 21:03:47.098 | ERROR    | __main__:main:59 - Неверный индекс запроса: 5
+2025-10-29 21:03:54.289 | INFO     | __main__:main:17 - Запуск ETL проекта
+2025-10-29 21:03:54.290 | INFO     | database:__init__:10 - Инициализация DatabaseManager
+2025-10-29 21:03:54.291 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
+2025-10-29 21:03:54.291 | INFO     | loader:__init__:9 - Инициализация DataLoader
+2025-10-29 21:03:54.292 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
