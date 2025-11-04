@@ -1,0 +1,33 @@
+# docker-compose.yml
+
+version: "3.8"
+
+services:
+  app:
+    build: .
+    container_name: etl_app_container
+    environment:
+      - DB_HOST=db
+      - DB_PORT=5432
+      - DB_USER=myuser
+      - DB_PASSWORD=mypassword
+      - POSTGRES_DB=mydatabase
+    depends_on:
+      - db
+    volumes:
+      - ./results:/app/results
+
+  db:
+    image: "postgres:13"
+    container_name: postgres_db_container
+    environment:
+      - POSTGRES_DB=mydatabase
+      - POSTGRES_USER=myuser
+      - POSTGRES_PASSWORD=mypassword
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+
+volumes:
+  postgres_data:

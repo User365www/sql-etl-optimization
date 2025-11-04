@@ -1,15 +1,16 @@
-import unittest
-import sys
 import os
-from unittest.mock import Mock, patch
+import sys
+import unittest
+from unittest.mock import Mock
 
-sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src'))
+sys.path.append(
+    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src")
+)
 
 from src.migrations import DatabaseMigrator
 
 
 class TestDatabaseMigrator(unittest.TestCase):
-
     def setUp(self):
         self.mock_db_manager = Mock()
         self.migrator = DatabaseMigrator(self.mock_db_manager)
@@ -21,8 +22,12 @@ class TestDatabaseMigrator(unittest.TestCase):
         mock_connection = Mock()
         mock_connection.cursor.return_value.__enter__ = Mock(return_value=mock_cursor)
         mock_connection.cursor.return_value.__exit__ = Mock(return_value=None)
-        self.mock_db_manager.get_connection.return_value.__enter__ = Mock(return_value=mock_connection)
-        self.mock_db_manager.get_connection.return_value.__exit__ = Mock(return_value=None)
+        self.mock_db_manager.get_connection.return_value.__enter__ = Mock(
+            return_value=mock_connection
+        )
+        self.mock_db_manager.get_connection.return_value.__exit__ = Mock(
+            return_value=None
+        )
 
         self.migrator.create_tables()
 
@@ -38,12 +43,16 @@ class TestDatabaseMigrator(unittest.TestCase):
         # Mock database connection with error
         mock_connection = Mock()
         mock_connection.cursor.side_effect = Exception("DB error")
-        self.mock_db_manager.get_connection.return_value.__enter__ = Mock(return_value=mock_connection)
-        self.mock_db_manager.get_connection.return_value.__exit__ = Mock(return_value=None)
+        self.mock_db_manager.get_connection.return_value.__enter__ = Mock(
+            return_value=mock_connection
+        )
+        self.mock_db_manager.get_connection.return_value.__exit__ = Mock(
+            return_value=None
+        )
 
         with self.assertRaises(Exception):
             self.migrator.create_tables()
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     unittest.main()

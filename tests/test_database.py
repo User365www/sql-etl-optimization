@@ -1,15 +1,16 @@
-import unittest
-import sys
 import os
-from unittest.mock import patch, Mock
+import sys
+import unittest
+from unittest.mock import Mock, patch
 
-sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src'))
+sys.path.append(
+    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src")
+)
 from src.database import DatabaseManager
 
 
 class TestDatabaseManager(unittest.TestCase):
-
-    @patch('database.psycopg2.connect')
+    @patch("database.psycopg2.connect")
     def test_connect_success(self, mock_connect):
         """Test successful database connection"""
         mock_connection = Mock()
@@ -21,7 +22,7 @@ class TestDatabaseManager(unittest.TestCase):
         mock_connect.assert_called_once_with(**db_manager._db_config)
         self.assertEqual(db_manager._connection, mock_connection)
 
-    @patch('database.psycopg2.connect')
+    @patch("database.psycopg2.connect")
     def test_connect_failure(self, mock_connect):
         """Test database connection failure"""
         mock_connect.side_effect = Exception("Connection failed")
@@ -50,8 +51,8 @@ class TestDatabaseManager(unittest.TestCase):
         # Should not raise an exception
         db_manager._disconnect()
 
-    @patch.object(DatabaseManager, '_connect')
-    @patch.object(DatabaseManager, '_disconnect')
+    @patch.object(DatabaseManager, "_connect")
+    @patch.object(DatabaseManager, "_disconnect")
     def test_get_connection_context_manager(self, mock_disconnect, mock_connect):
         """Test connection context manager"""
         mock_connection = Mock()
@@ -65,5 +66,5 @@ class TestDatabaseManager(unittest.TestCase):
         mock_disconnect.assert_called_once()
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     unittest.main()
