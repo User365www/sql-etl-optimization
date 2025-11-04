@@ -10,7 +10,7 @@ class JsonFormatter:
         logger.debug('JSON Форматирование завершено')
         return result
 
-class XmlFromatter:
+class XmlFormatter:
     def format(self, data, headers):
         logger.debug('Форматирование записей в XML')
         root = ET.Element('result')
@@ -27,6 +27,7 @@ def get_formatter(format_type):
     if format_type == 'json':
         return JsonFormatter()
     if format_type == 'xml':
-        return XmlFromatter()
-    logger.warning('Неизвестный тип форматтера')
-    raise None
+        return XmlFormatter()
+    else:
+        logger.warning('Неизвестный тип форматтера')
+        raise ValueError(f"Unknown format type: {format_type}")

@@ -463,3 +463,551 @@ LINE 1: INSERT INTO students (birthday, id, name, room, sex) VALUES ...
 2025-10-29 21:03:54.291 | INFO     | repository:__init__:5 - Инициализация DormitoryRepository
 2025-10-29 21:03:54.291 | INFO     | loader:__init__:9 - Инициализация DataLoader
 2025-10-29 21:03:54.292 | INFO     | migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:32:23.407 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:32:23.410 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-03 12:32:23.412 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:32:23.414 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-03 12:32:23.417 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:32:23.420 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-03 12:32:23.421 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:32:23.425 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:32:23.427 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-03 12:32:23.432 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 12:32:23.434 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:32:23.436 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 12:32:23.442 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 12:32:23.444 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-03 12:32:23.447 | ERROR    | src.loader:insert_data:57 - Ошибка при вставке данных: <Mock name='mock.connection.encoding' id='1812923486896'>
+2025-11-03 12:32:23.448 | INFO     | src.loader:insert_data:59 - Откат транзакции выполнен
+2025-11-03 12:32:23.454 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 12:32:23.455 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:32:23.456 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-03 12:32:23.457 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 12:32:23.458 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:32:23.460 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-03 12:32:23.467 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-03 12:32:23.468 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:32:23.469 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 12:32:23.471 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 12:32:23.472 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:32:23.473 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 12:32:23.474 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-03 12:32:23.475 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 12:32:23.476 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-03 12:32:23.476 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 12:32:23.478 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 12:32:23.479 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-03 12:32:23.479 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 12:32:23.481 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 12:32:23.481 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-03 12:32:23.482 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 12:32:23.484 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 12:32:23.484 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-03 12:32:23.485 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 12:33:35.720 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:33:35.721 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-03 12:33:35.722 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:33:35.723 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-03 12:33:35.725 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:33:35.727 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-03 12:33:35.729 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:33:35.732 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 12:33:35.735 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-03 12:33:35.742 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 12:33:35.743 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:33:35.745 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 12:33:35.747 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 12:33:35.748 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-03 12:33:35.752 | ERROR    | src.loader:insert_data:57 - Ошибка при вставке данных: <Mock name='mock.connection.encoding' id='1613305549488'>
+2025-11-03 12:33:35.753 | INFO     | src.loader:insert_data:59 - Откат транзакции выполнен
+2025-11-03 12:33:35.757 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 12:33:35.758 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:33:35.759 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-03 12:33:35.760 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 12:33:35.760 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:33:35.761 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-03 12:33:35.767 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-03 12:33:35.767 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:33:35.768 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 12:33:35.769 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 12:33:35.770 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 12:33:35.770 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 12:33:35.770 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-03 12:33:35.771 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 12:33:35.776 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-03 12:33:35.776 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 12:33:35.780 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 12:33:35.780 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-03 12:33:35.781 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 12:33:35.783 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 12:33:35.784 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-03 12:33:35.784 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 12:33:35.787 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 12:33:35.788 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-03 12:33:35.788 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 20:42:46.792 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:42:46.793 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-03 20:42:46.794 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:42:46.794 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-03 20:42:46.794 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:42:46.795 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-03 20:42:46.806 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:42:46.809 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:42:46.819 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-03 20:42:46.825 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 20:42:46.825 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:42:46.826 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 20:42:46.830 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 20:42:46.830 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-03 20:42:46.833 | ERROR    | src.loader:insert_data:57 - Ошибка при вставке данных: None
+2025-11-03 20:42:46.834 | INFO     | src.loader:insert_data:59 - Откат транзакции выполнен
+2025-11-03 20:42:46.840 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 20:42:46.841 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:42:46.842 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-03 20:42:46.843 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 20:42:46.844 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:42:46.847 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-03 20:42:46.951 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-03 20:42:46.952 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:42:46.953 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 20:42:46.955 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 20:42:46.957 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:42:46.958 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 20:42:46.959 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-03 20:42:46.961 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 20:42:46.961 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-03 20:42:46.962 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 20:42:46.964 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 20:42:46.964 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-03 20:42:46.964 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 20:42:46.967 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 20:42:46.968 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-03 20:42:46.968 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 20:42:46.970 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 20:42:46.970 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-03 20:42:46.972 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 20:55:11.908 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:55:11.909 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-03 20:55:11.910 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:55:11.911 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-03 20:55:11.916 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:55:11.918 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-03 20:55:11.919 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:55:11.923 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 20:55:11.928 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-03 20:55:11.938 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 20:55:11.939 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:55:11.941 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 20:55:11.958 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: 'Mock' object does not support the context manager protocol (missed __exit__ method)
+2025-11-03 20:55:11.966 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 20:55:11.966 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:55:11.968 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-03 20:55:11.969 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 20:55:11.970 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:55:11.972 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-03 20:55:11.976 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-03 20:55:11.978 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-03 20:55:11.979 | INFO     | src.main:main:39 - Выполнение запроса №<Mock name='ArgumentParser().parse_args().query_index' id='2386643706144'> в формате <Mock name='ArgumentParser().parse_args().format' id='2386643706480'>
+2025-11-03 20:55:11.979 | ERROR    | src.main:main:59 - Неверный индекс запроса: <Mock name='ArgumentParser().parse_args().query_index' id='2386643706144'>
+2025-11-03 20:55:11.984 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-03 20:55:11.985 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:55:11.986 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 20:55:11.988 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 20:55:11.989 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 20:55:11.990 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 20:55:11.990 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-03 20:55:11.992 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 20:55:11.992 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-03 20:55:11.993 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 20:55:11.994 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 20:55:11.994 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-03 20:55:11.995 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 20:55:11.996 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 20:55:11.997 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-03 20:55:11.997 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 20:55:11.999 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 20:55:11.999 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-03 20:55:12.000 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:06:47.274 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:06:47.275 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-03 21:06:47.276 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:06:47.276 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-03 21:06:47.277 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:06:47.278 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-03 21:06:47.278 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:06:47.279 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:06:47.281 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-03 21:06:47.301 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-03 21:06:47.304 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-03 21:06:47.305 | INFO     | src.main:main:39 - Выполнение запроса №<Mock name='ArgumentParser().parse_args().query_index' id='2770548376640'> в формате <Mock name='ArgumentParser().parse_args().format' id='2770548377648'>
+2025-11-03 21:06:47.305 | ERROR    | src.main:main:59 - Неверный индекс запроса: <Mock name='ArgumentParser().parse_args().query_index' id='2770548376640'>
+2025-11-03 21:06:47.307 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-03 21:06:47.308 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-03 21:06:47.308 | INFO     | src.main:main:39 - Выполнение запроса №<Mock name='ArgumentParser().parse_args().query_index' id='2770548376640'> в формате <Mock name='ArgumentParser().parse_args().format' id='2770548377648'>
+2025-11-03 21:06:47.308 | ERROR    | src.main:main:59 - Неверный индекс запроса: <Mock name='ArgumentParser().parse_args().query_index' id='2770548376640'>
+2025-11-03 21:06:47.311 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-03 21:06:47.311 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:06:47.312 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 21:06:47.313 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 21:06:47.313 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:06:47.313 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 21:06:47.314 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-03 21:06:47.321 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:06:47.322 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-03 21:06:47.323 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:06:47.325 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:06:47.325 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-03 21:06:47.326 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:06:47.328 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:06:47.328 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-03 21:06:47.329 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:06:47.330 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:06:47.331 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-03 21:06:47.331 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:45:00.184 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:45:00.185 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-03 21:45:00.186 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:45:00.188 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-03 21:45:00.190 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:45:00.192 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-03 21:45:00.194 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:45:00.197 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:45:00.201 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-03 21:45:00.212 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 21:45:00.212 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:45:00.214 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 21:45:00.215 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: 'Mock' object does not support the context manager protocol
+2025-11-03 21:45:00.223 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 21:45:00.223 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:45:00.225 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-03 21:45:00.227 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 21:45:00.228 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:45:00.230 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-03 21:45:00.234 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-03 21:45:00.243 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-03 21:45:00.244 | INFO     | src.main:main:39 - Выполнение запроса №1 в формате json
+2025-11-03 21:45:00.245 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-11-03 21:45:00.245 | INFO     | src.main:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-11-03 21:45:00.247 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-03 21:45:00.248 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:45:00.249 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 21:45:00.251 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 21:45:00.252 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:45:00.252 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 21:45:00.253 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-03 21:45:00.255 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:45:00.255 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-03 21:45:00.256 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:45:00.257 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:45:00.258 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-03 21:45:00.258 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:45:00.260 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:45:00.261 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-03 21:45:00.261 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:45:00.263 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:45:00.264 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-03 21:45:00.264 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:48:03.654 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:48:03.655 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-03 21:48:03.657 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:48:03.657 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-03 21:48:03.659 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:48:03.659 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-03 21:48:03.661 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:48:03.662 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-03 21:48:03.664 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-03 21:48:03.670 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 21:48:03.670 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:48:03.671 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 21:48:03.672 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: 'Mock' object does not support the context manager protocol
+2025-11-03 21:48:03.676 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 21:48:03.677 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:48:03.678 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-03 21:48:03.679 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-03 21:48:03.680 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:48:03.682 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-03 21:48:03.687 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-03 21:48:03.689 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-03 21:48:03.689 | INFO     | src.main:main:39 - Выполнение запроса №1 в формате json
+2025-11-03 21:48:03.691 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-11-03 21:48:03.692 | INFO     | src.main:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-11-03 21:48:03.694 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-03 21:48:03.695 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:48:03.695 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 21:48:03.697 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-03 21:48:03.698 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-03 21:48:03.699 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-03 21:48:03.700 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-03 21:48:03.701 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:48:03.702 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-03 21:48:03.702 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:48:03.704 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:48:03.705 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-03 21:48:03.706 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:48:03.708 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:48:03.708 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-03 21:48:03.709 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-03 21:48:03.716 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-03 21:48:03.717 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-03 21:48:03.718 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 08:49:59.402 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 08:49:59.404 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-04 08:49:59.406 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 08:49:59.408 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-04 08:49:59.411 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 08:49:59.413 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-04 08:49:59.417 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 08:49:59.421 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 08:49:59.424 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-04 08:49:59.433 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 08:49:59.434 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 08:49:59.436 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 08:49:59.442 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 08:49:59.442 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-04 08:49:59.444 | INFO     | src.loader:insert_data:45 - Вставлено 1 записей в таблицу rooms
+2025-11-04 08:49:59.445 | INFO     | src.loader:insert_data:51 - Вставлено 1 записей в таблицу students
+2025-11-04 08:49:59.445 | INFO     | src.loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-11-04 08:49:59.519 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 08:49:59.519 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 08:49:59.520 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-04 08:49:59.521 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 08:49:59.522 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 08:49:59.524 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-04 08:49:59.527 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-04 08:49:59.531 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-04 08:49:59.532 | INFO     | src.main:main:39 - Выполнение запроса №1 в формате json
+2025-11-04 08:49:59.534 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-11-04 08:49:59.535 | INFO     | src.main:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-11-04 08:49:59.542 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-04 08:49:59.543 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 08:49:59.545 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 08:49:59.547 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 08:49:59.548 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 08:49:59.549 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 08:49:59.550 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-04 08:49:59.552 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 08:49:59.552 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-04 08:49:59.552 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 08:49:59.555 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 08:49:59.556 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-04 08:49:59.556 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 08:49:59.559 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 08:49:59.559 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-04 08:49:59.560 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 08:49:59.563 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 08:49:59.563 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-04 08:49:59.564 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 09:04:43.619 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 09:04:43.621 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-04 09:04:43.623 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 09:04:43.625 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-04 09:04:43.627 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 09:04:43.629 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-04 09:04:43.631 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 09:04:43.635 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 09:04:43.639 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-04 09:04:43.647 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 09:04:43.647 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 09:04:43.650 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 09:04:43.657 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 09:04:43.657 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-04 09:04:43.659 | INFO     | src.loader:insert_data:45 - Вставлено 1 записей в таблицу rooms
+2025-11-04 09:04:43.660 | INFO     | src.loader:insert_data:51 - Вставлено 1 записей в таблицу students
+2025-11-04 09:04:43.661 | INFO     | src.loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-11-04 09:04:43.666 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 09:04:43.667 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 09:04:43.668 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-04 09:04:43.669 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 09:04:43.670 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 09:04:43.672 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-04 09:04:43.676 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-04 09:04:43.679 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-04 09:04:43.679 | INFO     | src.main:main:39 - Выполнение запроса №1 в формате json
+2025-11-04 09:04:43.681 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-11-04 09:04:43.682 | INFO     | src.main:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-11-04 09:04:43.687 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-04 09:04:43.688 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 09:04:43.689 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 09:04:43.690 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 09:04:43.691 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 09:04:43.692 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 09:04:43.692 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-04 09:04:43.694 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 09:04:43.694 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-04 09:04:43.695 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 09:04:43.697 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 09:04:43.697 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-04 09:04:43.697 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 09:04:43.699 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 09:04:43.700 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-04 09:04:43.700 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 09:04:43.702 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 09:04:43.703 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-04 09:04:43.703 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 16:48:26.599 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 16:48:26.624 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-04 16:48:26.626 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 16:48:26.627 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-04 16:48:26.629 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 16:48:26.630 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-04 16:48:26.632 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 16:48:26.636 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 16:48:26.640 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-04 16:48:26.645 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 16:48:26.646 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 16:48:26.647 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 16:48:26.651 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 16:48:26.652 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-04 16:48:26.653 | INFO     | src.loader:insert_data:45 - Вставлено 1 записей в таблицу rooms
+2025-11-04 16:48:26.654 | INFO     | src.loader:insert_data:51 - Вставлено 1 записей в таблицу students
+2025-11-04 16:48:26.654 | INFO     | src.loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-11-04 16:48:26.661 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 16:48:26.662 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 16:48:26.663 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-04 16:48:26.664 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 16:48:26.664 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 16:48:26.670 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-04 16:48:26.675 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-04 16:48:26.678 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-04 16:48:26.679 | INFO     | src.main:main:39 - Выполнение запроса №1 в формате json
+2025-11-04 16:48:26.686 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-11-04 16:48:26.687 | INFO     | src.main:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-11-04 16:48:26.688 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-04 16:48:26.689 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 16:48:26.690 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 16:48:26.692 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 16:48:26.692 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 16:48:26.693 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 16:48:26.694 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-04 16:48:26.696 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 16:48:26.696 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-04 16:48:26.697 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 16:48:26.698 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 16:48:26.699 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-04 16:48:26.699 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 16:48:26.701 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 16:48:26.702 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-04 16:48:26.702 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 16:48:26.704 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 16:48:26.704 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-04 16:48:26.705 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:27:00.987 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:27:00.988 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-04 17:27:00.990 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:27:00.992 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-04 17:27:00.994 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:27:00.995 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-04 17:27:00.995 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:27:00.997 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:27:01.000 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-04 17:27:01.005 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 17:27:01.007 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-04 17:27:01.010 | INFO     | src.loader:insert_data:45 - Вставлено 1 записей в таблицу rooms
+2025-11-04 17:27:01.011 | INFO     | src.loader:insert_data:51 - Вставлено 1 записей в таблицу students
+2025-11-04 17:27:01.012 | INFO     | src.loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-11-04 17:27:01.022 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-04 17:27:01.026 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-04 17:27:01.026 | INFO     | src.main:main:39 - Выполнение запроса №1 в формате json
+2025-11-04 17:27:01.028 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-11-04 17:27:01.029 | INFO     | src.main:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-11-04 17:27:01.031 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-04 17:27:01.032 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 17:27:01.033 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 17:27:01.035 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 17:27:01.036 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 17:27:01.042 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 17:27:01.043 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-04 17:27:01.044 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:27:01.044 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-04 17:27:01.045 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:27:01.047 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:27:01.047 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-04 17:27:01.048 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:27:01.050 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:27:01.051 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-04 17:27:01.051 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:27:01.053 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:27:01.053 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-04 17:27:01.054 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:28:24.202 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:28:24.203 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-04 17:28:24.205 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:28:24.206 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-04 17:28:24.208 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:28:24.209 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-04 17:28:24.211 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:28:24.215 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:28:24.218 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-04 17:28:24.227 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 17:28:24.229 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-04 17:28:24.234 | INFO     | src.loader:insert_data:45 - Вставлено 1 записей в таблицу rooms
+2025-11-04 17:28:24.235 | INFO     | src.loader:insert_data:51 - Вставлено 1 записей в таблицу students
+2025-11-04 17:28:24.236 | INFO     | src.loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-11-04 17:28:24.247 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-04 17:28:24.251 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-04 17:28:24.252 | INFO     | src.main:main:39 - Выполнение запроса №1 в формате json
+2025-11-04 17:28:24.254 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-11-04 17:28:24.255 | INFO     | src.main:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-11-04 17:28:24.257 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-04 17:28:24.258 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 17:28:24.259 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 17:28:24.261 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 17:28:24.263 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 17:28:24.268 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 17:28:24.269 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-04 17:28:24.270 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:28:24.271 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-04 17:28:24.271 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:28:24.273 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:28:24.274 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-04 17:28:24.274 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:28:24.276 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:28:24.277 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-04 17:28:24.278 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:28:24.280 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:28:24.280 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-04 17:28:24.281 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:29:55.357 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:29:55.358 | ERROR    | src.database:_connect:26 - Ошибка подключения к бд: Connection failed
+2025-11-04 17:29:55.360 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:29:55.361 | INFO     | src.database:_connect:24 - Соединение успешно установлено
+2025-11-04 17:29:55.362 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:29:55.362 | INFO     | src.database:_disconnect:33 - Соединение с бд закрыто
+2025-11-04 17:29:55.363 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:29:55.366 | INFO     | src.database:__init__:10 - Инициализация DatabaseManager
+2025-11-04 17:29:55.370 | WARNING  | src.formatters:get_formatter:32 - Неизвестный тип форматтера
+2025-11-04 17:29:55.376 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 17:29:55.378 | INFO     | src.loader:insert_data:30 - Начало загрузки данных: rooms=rooms.json, students=students.json
+2025-11-04 17:29:55.380 | INFO     | src.loader:insert_data:45 - Вставлено 1 записей в таблицу rooms
+2025-11-04 17:29:55.381 | INFO     | src.loader:insert_data:51 - Вставлено 1 записей в таблицу students
+2025-11-04 17:29:55.382 | INFO     | src.loader:insert_data:53 - Данные успешно загружены в базу данных
+2025-11-04 17:29:55.384 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 17:29:55.384 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 17:29:55.385 | ERROR    | src.loader:_load_json_data:22 - Файл не найден: nonexistent.json
+2025-11-04 17:29:55.387 | INFO     | src.loader:__init__:9 - Инициализация DataLoader
+2025-11-04 17:29:55.388 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 17:29:55.389 | INFO     | src.loader:_load_json_data:18 - Успешно загружено 1 записей из test_path.json
+2025-11-04 17:29:55.394 | INFO     | src.main:main:17 - Запуск ETL проекта
+2025-11-04 17:29:55.397 | INFO     | src.main:main:34 - Загрузка данных в базу
+2025-11-04 17:29:55.399 | INFO     | src.main:main:39 - Выполнение запроса №1 в формате json
+2025-11-04 17:29:55.402 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: 1_student_count_by_room.json
+2025-11-04 17:29:55.403 | INFO     | src.main:main:65 - ETL процесс успешно завершен. Результат сохранен в 1_student_count_by_room.json
+2025-11-04 17:29:55.405 | INFO     | src.main:save_results:14 - Результаты успешно сохранены в файл: test_output.json
+2025-11-04 17:29:55.406 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 17:29:55.412 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 17:29:55.414 | INFO     | src.migrations:create_tables:49 - Таблицы и индексы успешно созданы
+2025-11-04 17:29:55.415 | INFO     | src.migrations:__init__:5 - Инициализация DatabaseMigrator
+2025-11-04 17:29:55.416 | INFO     | src.migrations:create_tables:9 - Создание таблиц и индексов
+2025-11-04 17:29:55.417 | ERROR    | src.migrations:create_tables:51 - Ошибка при создании таблиц и индексов: DB error
+2025-11-04 17:29:55.419 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:29:55.419 | INFO     | src.repository:get_rooms_with_mixed_sex:51 - Выполнение запроса: комнаты со студентами разного пола
+2025-11-04 17:29:55.420 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:29:55.422 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:29:55.422 | INFO     | src.repository:get_rooms_with_student_count:18 - Выполнение запроса: комнаты с количеством студентов
+2025-11-04 17:29:55.423 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:29:55.425 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:29:55.426 | INFO     | src.repository:get_top5_rooms_largest_age_diff:39 - Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте
+2025-11-04 17:29:55.426 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
+2025-11-04 17:29:55.428 | INFO     | src.repository:__init__:5 - Инициализация DormitoryRepository
+2025-11-04 17:29:55.429 | INFO     | src.repository:get_top5_rooms_smallest_avg_age:28 - Выполнение запроса: топ-5 комнат с наименьшим средним возрастом
+2025-11-04 17:29:55.429 | INFO     | src.repository:_execute_query:9 - Выполнение SQL запроса
