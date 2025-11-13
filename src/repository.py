@@ -1,12 +1,13 @@
+from typing import Any, List, Tuple
 from loguru import logger
 
 
 class DormitoryRepository:
-    def __init__(self, db_manager):
+    def __init__(self, db_manager: Any) -> None:
         logger.info("Инициализация DormitoryRepository")
         self._db_manager = db_manager
 
-    def _execute_query(self, query):
+    def _execute_query(self, query: str) -> List[Tuple[Any, ...]]:
         logger.info("Выполнение SQL запроса")
         with self._db_manager.get_connection() as conn:
             with conn.cursor() as cursor:
@@ -15,7 +16,7 @@ class DormitoryRepository:
                 logger.debug(f"Запрос выполнен, получено {len(result)} записей")
                 return result
 
-    def get_rooms_with_student_count(self):
+    def get_rooms_with_student_count(self) -> List[Tuple[Any, ...]]:
         logger.info("Выполнение запроса: комнаты с количеством студентов")
         query = """
             SELECT  r.name, count(*)
@@ -25,7 +26,7 @@ class DormitoryRepository:
         """
         return self._execute_query(query)
 
-    def get_top5_rooms_smallest_avg_age(self):
+    def get_top5_rooms_smallest_avg_age(self) -> List[Tuple[Any, ...]]:
         logger.info("Выполнение запроса: топ-5 комнат с наименьшим средним возрастом")
         query = """
             SELECT r.name,
@@ -37,7 +38,7 @@ class DormitoryRepository:
         """
         return self._execute_query(query)
 
-    def get_top5_rooms_largest_age_diff(self):
+    def get_top5_rooms_largest_age_diff(self) -> List[Tuple[Any, ...]]:
         logger.info("Выполнение запроса: топ-5 комнат с наибольшей разницей в возрасте")
         query = """
             SELECT r.name,
@@ -52,7 +53,7 @@ class DormitoryRepository:
         """
         return self._execute_query(query)
 
-    def get_rooms_with_mixed_sex(self):
+    def get_rooms_with_mixed_sex(self) -> List[Tuple[Any, ...]]:
         logger.info("Выполнение запроса: комнаты со студентами разного пола")
         query = """
             SELECT r.name

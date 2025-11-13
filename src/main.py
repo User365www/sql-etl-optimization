@@ -1,4 +1,6 @@
 import argparse
+import os
+from typing import Any, List, Tuple
 
 from loguru import logger
 
@@ -10,14 +12,17 @@ from .repository import DormitoryRepository
 logger.add("etl.log", rotation="10 MB", level="INFO", encoding="utf-8")
 
 
-def save_results(data, filename):
+def save_results(data: str, filename: str) -> None:
     logger.debug(f"Сохранение результата в файл: {filename}")
-    with open(f"results/{filename}", "w", encoding="utf-8") as f:
+    filepath = f"results/{filename}"
+    directory = os.path.dirname(filepath)
+    os.makedirs(directory, exist_ok=True)
+    with open(filepath, "w", encoding="utf-8") as f:
         f.write(data)
     logger.info(f"Результаты успешно сохранены в файл: {filename}")
 
 
-def main():
+def main() -> None:
     logger.info("Запуск ETL проекта")
 
     db_manager = DatabaseManager()
@@ -48,20 +53,20 @@ def main():
     formatter = get_formatter(output_format)
 
     if query_index == 1:
-        headers = ["room_name", "students_count"]
-        data = repository.get_rooms_with_student_count()
+        headers: List[str] = ["room_name", "students_count"]
+        data: List[Tuple[Any, ...]] = repository.get_rooms_with_student_count()
         filename = f"1_student_count_by_room.{output_format}"
     elif query_index == 2:
-        headers = ["room_name", "average_age"]
-        data = repository.get_top5_rooms_smallest_avg_age()
+        headers: List[str] = ["room_name", "average_age"]
+        data: List[Tuple[Any, ...]] = repository.get_top5_rooms_smallest_avg_age()
         filename = f"2_top5_rooms_smallest_avg_age.{output_format}"
     elif query_index == 3:
-        headers = ["room_name", "age_difference_days"]
-        data = repository.get_top5_rooms_largest_age_diff()
+        headers: List[str] = ["room_name", "age_difference_days"]
+        data: List[Tuple[Any, ...]] = repository.get_top5_rooms_largest_age_diff()
         filename = f"3_top5_rooms_largest_age_diff.{output_format}"
     elif query_index == 4:
-        headers = ["room_name"]
-        data = repository.get_rooms_with_mixed_sex()
+        headers: List[str] = ["room_name"]
+        data: List[Tuple[Any, ...]] = repository.get_rooms_with_mixed_sex()
         filename = f"4_rooms_with_mixed_sex.{output_format}"
     else:
         logger.error(f"Неверный индекс запроса: {query_index}")

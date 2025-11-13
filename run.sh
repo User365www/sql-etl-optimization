@@ -12,7 +12,7 @@ FORMAT=$2
 
 echo "Запуск ETL процесса для запроса №${QUERY_INDEX} в формате ${FORMAT}..."
 
-docker-compose up -d db && docker-compose run --rm app python src/main.py ${QUERY_INDEX} ${FORMAT} --rooms data/rooms.json --students data/students.json
+docker-compose up -d db && docker-compose run --rm app python -m src.main ${QUERY_INDEX} ${FORMAT} --rooms data/rooms.json --students data/students.json
 
 echo "ETL процесс завершен. Остановка контейнера с базой данных..."
 docker-compose down

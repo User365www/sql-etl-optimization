@@ -1,18 +1,19 @@
 import json
+from typing import List, Dict, Any
 
 from loguru import logger
 from psycopg2.extras import execute_values
 
 from .migrations import DatabaseMigrator
-
+from .sql_queries import INSERT_ROOMS_QUERY, INSERT_STUDENTS_QUERY
 
 class DataLoader:
-    def __init__(self, db_manager):
+    def __init__(self, db_manager: Any) -> None:
         logger.info("Инициализация DataLoader")
         self._db_manager = db_manager
         self._migrator = DatabaseMigrator(self._db_manager)
 
-    def _load_json_data(self, file_path):
+    def _load_json_data(self, file_path: str) -> List[Dict[str, Any]]:
         try:
             logger.debug(f"Загрузка данных из файла: {file_path}")
             with open(file_path, "r", encoding="utf-8") as f:
@@ -27,7 +28,7 @@ class DataLoader:
             logger.error(f"Ошибка при загрузке данных из {file_path}: {e}")
             raise
 
-    def insert_data(self, rooms_path, students_path):
+    def insert_data(self, rooms_path: str, students_path: str) -> None:
         self._migrator.create_tables()
         logger.info(
             f"Начало загрузки данных: rooms={rooms_path}, students={students_path}"
@@ -44,9 +45,7 @@ class DataLoader:
                 try:
                     logger.debug("Подготовка данных комнат для вставки")
                     rooms_to_insert = [(room["id"], room["name"]) for room in rooms_data]
-                    insert_rooms_query = ("INSERT INTO rooms (id, name) VALUES %s"
-                                          " ON CONFLICT (id) DO NOTHING")
-                    execute_values(cursor, insert_rooms_query, rooms_to_insert)
+                    execute_values(cursor, INSERT_ROOMS_QUERY, rooms_to_insert)
                     logger.info(
                         f"Вставлено {len(rooms_to_insert)} записей в таблицу rooms"
                     )
@@ -56,9 +55,7 @@ class DataLoader:
                         (s["birthday"], s["id"], s["name"], s["room"], s["sex"])
                         for s in student_data
                     ]
-                    insert_students_query = ("INSERT INTO students (birthday, id, name,"
-                                " room_id, sex) VALUES %s ON CONFLICT (id) DO NOTHING")
-                    execute_values(cursor, insert_students_query, students_to_insert)
+                    execute_values(cursor, INSERT_STUDENTS_QUERY, students_to_insert)
                     logger.info(
                         f"Вставлено {len(students_to_insert)} записей в таблицу students"
                     )
