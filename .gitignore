@@ -29,3 +29,7 @@ results/
 
 # Файлы, создаваемые Docker
 docker-compose.override.yml
+
+# Logs
+*.log
+etl.log

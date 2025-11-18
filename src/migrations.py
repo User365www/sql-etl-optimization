@@ -1,14 +1,15 @@
+from typing import List, Any
 from loguru import logger
 
 
 class DatabaseMigrator:
-    def __init__(self, db_manager):
+    def __init__(self, db_manager: Any) -> None:
         logger.info("Инициализация DatabaseMigrator")
         self.db_manager = db_manager
 
-    def create_tables(self):
+    def create_tables(self) -> None:
         logger.info("Создание таблиц и индексов")
-        create_tables_query = [
+        create_tables_query: List[str] = [
             """
             CREATE TABLE IF NOT EXISTS rooms (
                 id INTEGER PRIMARY KEY,
@@ -27,12 +28,10 @@ class DatabaseMigrator:
             """,
         ]
 
-        create_indexes_sql = [
+        create_indexes_sql: List[str] = [
             "CREATE INDEX IF NOT EXISTS idx_students_room_id ON students(room_id)",
-            "CREATE INDEX IF NOT EXISTS idx_students_room_birthday"
-            " ON students(room_id, birthday)",
+            "CREATE INDEX IF NOT EXISTS idx_students_room_birthday ON students(room_id, birthday)",
             "CREATE INDEX IF NOT EXISTS idx_students_room_sex ON students(room_id, sex)",
-            "CREATE INDEX IF NOT EXISTS idx_rooms_id ON rooms(id)",
         ]
 
         try:
